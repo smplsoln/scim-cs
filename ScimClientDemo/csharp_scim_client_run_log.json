@@ -1,0 +1,116 @@
+PS C:\dev\ms\entraid\ScimClientDemo> dotnet run
+➡ Creating user...
+✅ Created user:
+{
+  "schemas": [
+    "urn:ietf:params:scim:schemas:core:2.0:User"
+  ],
+  "id": "7ba0e7fa-6678-4181-becd-61c67cbc6c04",
+  "userName": "john.doe@example.com",
+  "name": {
+    "givenName": "John",
+    "familyName": "Doe"
+  },
+  "emails": [
+    {
+      "value": "john.doe@example.com",
+      "type": null,
+      "primary": true
+    }
+  ],
+  "active": true
+}
+
+➡ Listing users...
+{
+  "Resources": [
+    {
+      "schemas": [
+        "urn:ietf:params:scim:schemas:core:2.0:User"
+      ],
+      "id": "7ba0e7fa-6678-4181-becd-61c67cbc6c04",
+      "userName": "john.doe@example.com",
+      "name": {
+        "givenName": "John",
+        "familyName": "Doe"
+      },
+      "emails": [
+        {
+          "value": "john.doe@example.com",
+          "type": null,
+          "primary": true
+        }
+      ],
+      "active": true
+    }
+  ],
+  "totalResults": 1,
+  "itemsPerPage": 1,
+  "startIndex": 1
+}
+
+➡ Getting user by id...
+{
+  "schemas": [
+    "urn:ietf:params:scim:schemas:core:2.0:User"
+  ],
+  "id": "7ba0e7fa-6678-4181-becd-61c67cbc6c04",
+  "userName": "john.doe@example.com",
+  "name": {
+    "givenName": "John",
+    "familyName": "Doe"
+  },
+  "emails": [
+    {
+      "value": "john.doe@example.com",
+      "type": null,
+      "primary": true
+    }
+  ],
+  "active": true
+}
+
+➡ Patching user (name.givenName -> "Johnny", active -> false)...
+{
+  "schemas": [
+    "urn:ietf:params:scim:schemas:core:2.0:User"
+  ],
+  "id": "7ba0e7fa-6678-4181-becd-61c67cbc6c04",
+  "userName": "john.doe@example.com",
+  "name": {
+    "givenName": "Johnny",
+    "familyName": "Doe"
+  },
+  "emails": [
+    {
+      "value": "john.doe@example.com",
+      "type": null,
+      "primary": true
+    }
+  ],
+  "active": false
+}
+
+➡ Updating user (full PUT) ...
+{
+  "schemas": [
+    "urn:ietf:params:scim:schemas:core:2.0:User"
+  ],
+  "id": "7ba0e7fa-6678-4181-becd-61c67cbc6c04",
+  "userName": "john.doe@example.com",
+  "name": {
+    "givenName": "Jonathan",
+    "familyName": "Doe"
+  },
+  "emails": [
+    {
+      "value": "john.doe@example.com",
+      "type": null,
+      "primary": true
+    }
+  ],
+  "active": true
+}
+
+➡ Deleting user ...
+✅ User deleted
